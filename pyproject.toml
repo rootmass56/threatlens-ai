@@ -1,6 +1,6 @@
 
 [build-system]
-requires = ["setuptools==84.0.0", "wheel==0.48.0"]
+requires = ["setuptools==84.2.1", "wheel==0.48.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -10,35 +10,35 @@ description = "Operationally hardened SOC platform with observability, resilienc
 readme = "README.md"
 requires-python = ">=3.11,<3.12"
 dependencies = [
-    "streamlit==1.66.1",
-    "fastapi==0.141.1",
-    "starlette==1.7.0",
-    "uvicorn[standard]==0.53.0",
+    "streamlit==1.67.0",
+    "fastapi==0.165.0",
+    "starlette==1.10.0",
+    "uvicorn[standard]==0.54.0",
     "argon2-cffi==25.1.0",
-    "PyJWT==2.15.0",
-    "python-multipart==0.0.32",
-    "email-validator==2.3.0",
+    "PyJWT==2.15.1",
+    "python-multipart==0.0.34",
+    "email-validator==2.4.0",
     "pandas==2.2.3",
     "Pillow==13.0.0",
     "plotly==6.5.2",
-    "reportlab==5.0.1",
-    "python-dotenv==1.2.3",
-    "pydantic==2.13.5",
-    "pyyaml==6.0.3",
+    "reportlab==5.1.2",
+    "python-dotenv==1.2.4",
+    "pydantic==2.14.4",
+    "pyyaml==6.0.4",
     "requests==2.34.2",
-    "sqlalchemy==2.0.54",
-    "alembic==1.20.0",
-    "psycopg[binary]==3.3.6",
-    "pgvector==0.5.0",
-    "redis==8.1.0",
+    "sqlalchemy==2.1.9",
+    "alembic==1.20.1",
+    "psycopg[binary]==3.3.9",
+    "pgvector==0.5.1",
+    "redis==8.2.0",
 ]
 
 [project.optional-dependencies]
 dev = [
-    "pytest==9.1.1",
+    "pytest==9.2.0",
     "pytest-cov==7.1.0",
-    "ruff==0.16.8",
-    "httpx2==2.13.1",
+    "ruff==0.17.6",
+    "httpx2==2.16.2",
 ]
 
 [tool.setuptools.packages.find]
